@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Assignment</title>
+</head>
+<body style="font-family: 'Times New Roman', Times, serif; margin: 30px; line-height: 1.8; color: #222;">
+
+  <h1 style="text-align: center; font-size: 26px;">Trial Questions</h1>
+  
+  <h2 style="margin-top: 40px; font-size: 20px; padding-bottom: 4px;">Question 1 – Text Formatting</h2>
+
+  <!-- i. Superscript using <sup> tag -->
+  <p>
+    i. &nbsp; a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>
+  </p>
+
+  <!-- ii. Subscript using <sub> tag -->
+  <p>
+    ii. &nbsp; log<sub>b</sub> a = log<sub>c</sub> a / log<sub>c</sub> b
+  </p>
+
+  <!-- iii. Superscript, subscript, bold italic, and special color using <span> -->
+  <p>
+    iii. &nbsp; This text contains <sup>sensitive</sup> information which may be
+    <sub>deciphered</sub> by <strong><em><span style="color: rgb(143, 5, 5);">NASA</span></em></strong>.
+  </p>
+
+
+  <!-- =============================================
+       QUESTION 2i: My First List (Nested)
+       ============================================= -->
+  <h2 style="margin-top: 40px; font-size: 20px; padding-bottom: 4px;">Question 2 </h2>
+  
+  <strong><ol style="list-style-type: lower-roman;"><li>My First List</li></0l>
+
+  <!-- Outer ordered list using Roman numerals (type="I" is set via CSS) -->
+  <ol style="list-style-type: lower-roman;">
+
+    <li style="list-style-type: decimal;">
+      Fruits
+      <!-- Nested ordered list (decimal numbers) -->
+      <ol>
+
+        <li style="list-style-type: lower-roman;">
+          Berries:
+          <!-- Nested unordered list with open circles -->
+          <ul style="list-style-type: circle;">
+            <li>Apples</li>
+            <li>Tomatoes</li>
+          </ul>
+        </li>
+
+        <li style="list-style-type: lower-roman;">
+          Drupes
+          <!-- Nested unordered list with filled squares -->
+          <ul style="list-style-type: square;">
+            <li>Mango</li>
+            <li>Avocado</li>
+          </ul>
+        </li>
+
+      </ol>
+    </li>
+
+    <li style="list-style-type: decimal;">
+      Vegetables
+      <!-- Nested ordered list using lowercase letters (a, b, c) -->
+      <ol style="list-style-type: lower-alpha;">
+
+        <li>
+          Leafy
+          <ul style="list-style-type: disc;">
+            <li>Kale</li>
+            <li>Spinach</li>
+          </ul>
+        </li>
+
+        <li>
+          Non-leafy
+          <ul style="list-style-type: disc;">
+            <li>Cabbage</li>
+          </ul>
+        </li>
+
+      </ol>
+    </li>
+
+    <li style="list-style-type: decimal;">
+      Meats
+      <ul style="list-style-type: disc;">
+
+        <li>
+          White meats
+          <!-- Nested ordered list using uppercase letters (A, B, C) -->
+          <ol style="list-style-type: upper-alpha;">
+            <li>Chicken</li>
+            <li>Tuna</li>
+          </ol>
+        </li>
+
+        <li>
+          Red Meats
+          <!-- Nested ordered list using uppercase Roman numerals (I, II, III) -->
+          <ol style="list-style-type: upper-roman;">
+            <li>Beef</li>
+            <li>Mutton</li>
+          </ol>
+        </li>
+
+      </ul>
+    </li>
+
+  </ol>
+</strong>
+  <!-- Horizontal rule separating the two lists -->
+  <hr style="margin: 30px 0; border: none;" />
+
+
+  <strong><ol style="list-style-type: lower-roman; border-top: 2px solid #555; padding-bottom: 1px;" start="2"><li>My Second List</li></0l>
+
+  <!-- Outer ordered list using uppercase letters -->
+  <ol style="list-style-type: upper-alpha;">
+
+    <li>
+      Fruits
+      <ol>
+
+        <li>
+          Berries:
+          <ol style="list-style-type: lower-alpha;">
+            <li>Apples</li>
+            <li>Tomatoes</li>
+          </ol>
+        </li>
+
+        <li>
+          Drupes
+          <ol style="list-style-type: lower-roman;">
+            <li>Mango</li>
+            <li>Avocado</li>
+          </ol>
+        </li>
+
+      </ol>
+    </li>
+
+    <li>
+      Vegetables
+      <ul style="list-style-type: disc;">
+
+        <li>
+          Leafy
+          <ol style="list-style-type: lower-roman;">
+            <li>Kale</li>
+            <li>Spinach</li>
+          </ol>
+        </li>
+
+        <li>
+          Non-leafy
+          <ol style="list-style-type: lower-alpha;">
+            <li>Cabbage</li>
+          </ol>
+        </li>
+
+      </ul>
+    </li>
+
+    <li>
+      Meats
+      <ul style="list-style-type: square;">
+        <li>White meats</li>
+      </ul>
+    </li>
+
+  </ol>
+ <br/>
+  <ol style="list-style-type: lower-roman;" start="3"><li>My First  Table</li></0l>
+
+
+  <table style="border-collapse: collapse; margin-top: 10px; margin-bottom: 30px;">
+    <!-- Table head row -->
+    <thead>
+      <tr>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; font-weight: bold;">Monday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;  font-weight: bold;">Tuesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;  font-weight: bold;">Wednesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;  font-weight: bold;">Thursday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; font-weight: bold;">Friday</th>
+      </tr>
+    </thead>
+
+    <!-- Table body rows -->
+    <tbody>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS102</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS102</td>
+      </tr>
+    </tbody>
+  </table>
+
+    <br/> <ol style="list-style-type: lower-roman;" start="4"><li>My Second Table</li></ol>
+
+
+  <!-- border="1" adds visible borders directly in HTML (old style, shown for learning) -->
+  <table border="1" style="border-collapse: collapse; margin-top: 10px; margin-bottom: 30px;">
+    <thead>
+      <tr>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Monday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Tuesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Wednesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Thursday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Friday</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS102</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS102</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+    <br/> <ol style="list-style-type: lower-roman;" start="5"><li>My Third Table</li></ol>
+  
+
+  <table style="border-collapse: collapse; margin-top: 10px; margin-bottom: 30px;">
+    <thead>
+      <tr>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Monday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Tuesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Wednesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Thursday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Friday</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+        <!-- This cell contains an ordered list inside the table cell -->
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">
+          <ol>
+            <li>Eat</li>
+            <li>Sleep</li>
+          </ol>
+        </td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS102</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS102</td>
+      </tr>
+    </tbody>
+  </table>
+
+<br/> <ol style="list-style-type: lower-roman;" start="6"><li>My Forth Table</li></ol>
+
+  <table style="border-collapse: collapse; margin-top: 10px; margin-bottom: 30px;">
+    <thead>
+      <tr>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Monday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Tuesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;"></th>          <!-- empty header for BREAK column -->
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Wednesday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;"></th>          <!-- empty header for LUNCH column -->
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Thursday</th>
+        <th style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; background-color: #f0f0f0; font-weight: bold;">Friday</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      <!-- Row 1 -->
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS101</td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+
+        <!-- rowspan="2" makes this cell span 2 rows downward (BREAK written vertically) -->
+        <td rowspan="2" style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; text-align: center; font-weight: bold; writing-mode: horizontal-tb; letter-spacing: 2px;">B<br>R<br>E<br>A<br>K</td>
+
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+
+        <!-- rowspan="2" for LUNCH column -->
+        <td rowspan="2" style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px; text-align: center; font-weight: bold; writing-mode: horizontal-tb; letter-spacing: 2px;">L<br>U<br>N<br>C<br>H</td>
+
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"><strong>SCS102</strong></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+      </tr>
+
+      <!-- Row 2 -->
+      <tr>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"><strong>SCS111</strong></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>   <!-- Tuesday is empty in row 2 -->
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS104</td>
+        <!-- BREAK cell already covers this row via rowspan -->
+        <!-- Thursday is empty in row 2 (covered by SCS102 above — no, separate) -->
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;"></td>
+        <td style="border: 1px solid #444; padding: 8px 14px; text-align: left; min-width: 80px;">SCS105</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+</body>
+</html>
